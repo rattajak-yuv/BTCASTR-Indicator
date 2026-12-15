@@ -32339,3 +32339,7 @@ date,source,rule_name,transit_planet,target,aspect,aspect_angle,orb,orb_factor,a
 2028-12-13,aspect,Jupiter overextension,Jupiter,Sun,square,90.0,0.0272,0.9909,0.85,1.1,0.9265,Sideways,Low Volatility,global,1.0,1.0,1.0,0.7412251703183337,0.0,1.297144048057084,0.5559188777387503,0.0,0.0,1.1118377554775005
 2028-12-13,aspect,Saturn hard pressure,Saturn,Moon,square,90.0,1.4998,0.5001,0.85,1.0,0.4251,Sideways,Low Volatility,global,1.0,1.0,1.0,0.0,0.8501025766653902,0.3400410306661561,0.0,0.5100615459992341,0.0,0.4250512883326951
 2028-12-13,house,Saturn in house 12,Saturn,House 12,house_position,,,,,,1.0,Sideways,Low Volatility,global,1.0,1.0,1.0,0.0,0.9,0.0,0.0,0.8,0.0,0.0
+2028-12-14,aspect,Jupiter expansion to core points,Jupiter,Asc,sextile,60.0,1.2417,0.5861,0.55,1.25,0.403,Sideways,Low Volatility,global,1.0,1.0,1.0,0.8059009486006399,0.0,0.0,0.080590094860064,0.0,0.4835405691603839,0.0
+2028-12-14,aspect,Jupiter overextension,Jupiter,Sun,square,90.0,0.1817,0.9394,0.85,1.1,0.8784,Sideways,Low Volatility,global,1.0,1.0,1.0,0.7026867637447811,0.0,1.2297018365533667,0.5270150728085857,0.0,0.0,1.0540301456171715
+2028-12-14,aspect,Saturn hard pressure,Saturn,Moon,square,90.0,1.541,0.4863,0.85,1.0,0.4134,Sideways,Low Volatility,global,1.0,1.0,1.0,0.0,0.8267625558357561,0.33070502233430243,0.0,0.49605753350145365,0.0,0.41338127791787804
+2028-12-14,house,Saturn in house 12,Saturn,House 12,house_position,,,,,,1.0,Sideways,Low Volatility,global,1.0,1.0,1.0,0.0,0.9,0.0,0.0,0.8,0.0,0.0
